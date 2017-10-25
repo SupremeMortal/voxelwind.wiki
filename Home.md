@@ -1,4 +1,4 @@
-# ![Logo](https://github.com/voxelwind/website/blob/master/assets/images/voxelwind-mark.png?raw=true) Wiki
+# ![Logo](https://github.com/voxelwind/website/blob/master/assets/images/voxelwind-mark.png?raw=true)&nbsp;&nbsp;<sup>**Wiki**</sup>
 
 
 ### Plugins
